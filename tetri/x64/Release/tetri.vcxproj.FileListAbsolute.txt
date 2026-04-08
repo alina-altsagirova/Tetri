@@ -1,0 +1,3 @@
+C:\Users\clair\source\repos\tetri\x64\Release\raylib.dll
+C:\Users\clair\source\repos\tetri\tetri\x64\Release\tetri.vcxproj.Up2Date
+C:\Users\clair\source\repos\tetri\x64\Release\glfw3.dll
